@@ -240,7 +240,7 @@ curl -X POST http://localhost:8080/users \
 
 **Andrey Felipe de Lima**
 
-- GitHub: [@AndreyLima07](https://github.com/AndreyLima07)
+- GitHub: [@andreylima0794](https://github.com/andreylima0794)
 - LinkedIn: [Andrey Felipe de Lima](https://www.linkedin.com/in/andrey-felipe-de-lima/)
 - Email: andreylima@alunos.utfpr.edu.br
 
